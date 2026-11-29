@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-11-29T05:55:26.218Z",
-  "total_records": 490,
+  "last_updated": "2026-11-29T15:11:43.862Z",
+  "total_records": 492,
   "dataset": [
+    {
+      "id": "1917-2019-hindi-dubbed-trailer",
+      "slug": "1917-2019-hindi-dubbed-trailer",
+      "title": "1917 (2019) – Drama/War | Exclusively on HDHub4u",
+      "movieName": "1917 (2019) – Drama/War | Exclusively on HDHub4u",
+      "year": 2019,
+      "qualityBadge": "HD",
+      "link": "/1917-2019-hindi-dubbed-trailer/",
+      "posterUrl": "https://catimages.org/images/2026/11/29/1917-2019-Hindi-Dubbed-Trailer-HDHub4u.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "wwe-survivor-series-wargames-2026-webrip-hindi-full-event",
+      "slug": "wwe-survivor-series-wargames-2026-webrip-hindi-full-event",
+      "title": "WWE Survivor Series: WarGames (2026) & | Full Event",
+      "movieName": "WWE Survivor Series: WarGames (2026) & | Full Event",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/wwe-survivor-series-wargames-2026-webrip-hindi-full-event/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "he-is-psychometric-season-1-webrip-hindi-full-series",
       "slug": "he-is-psychometric-season-1-webrip-hindi-full-series",
