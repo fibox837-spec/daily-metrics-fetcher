@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-11-30T15:09:10.416Z",
-  "total_records": 497,
+  "last_updated": "2026-12-01T06:30:10.161Z",
+  "total_records": 500,
   "dataset": [
+    {
+      "id": "dark-season-1-hindi-studio-dub-webrip-all-episodes",
+      "slug": "dark-season-1-hindi-studio-dub-webrip-all-episodes",
+      "title": "Dark (Season 1) DS & | NF Series",
+      "movieName": "Dark (Season 1) DS & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/dark-season-1-hindi-studio-dub-webrip-all-episodes/",
+      "posterUrl": "https://catimages.org/images/2026/12/01/Dark-Season-1-HQ-Hindi-Dubbed-HDRip-Full-Series-HDHub4u.Ag.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "sense-and-sensibility-2026-webrip-hindi-full-movie",
+      "slug": "sense-and-sensibility-2026-webrip-hindi-full-movie",
+      "title": "Sense and Sensibility (2026) & | Full Movie",
+      "movieName": "Sense and Sensibility (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/sense-and-sensibility-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "melbourne-mates-season-1-webrip-hindi-full-series",
+      "slug": "melbourne-mates-season-1-webrip-hindi-full-series",
+      "title": "Melbourne Mates (Season 1) & | NF Series",
+      "movieName": "Melbourne Mates (Season 1) & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/melbourne-mates-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "40-days-and-40-nights-2002-hindi-bluray-full-movie",
       "slug": "40-days-and-40-nights-2002-hindi-bluray-full-movie",
