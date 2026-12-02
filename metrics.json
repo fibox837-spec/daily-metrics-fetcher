@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-01T06:30:10.161Z",
-  "total_records": 500,
+  "last_updated": "2026-12-02T04:02:17.411Z",
+  "total_records": 503,
   "dataset": [
+    {
+      "id": "trinity-season-1-hindi-webrip-all-episodes",
+      "slug": "trinity-season-1-hindi-webrip-all-episodes",
+      "title": "Trinity (Season 1) & | | NF Series",
+      "movieName": "Trinity (Season 1) & | | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/trinity-season-1-hindi-webrip-all-episodes/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/4V1DsqIwLmEKsgfzQayDF60eRYc.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "final-table-season-1-webrip-hindi-full-series",
+      "slug": "final-table-season-1-webrip-hindi-full-series",
+      "title": "Final Table (Season 1) & | PrimeVideo Series | ALL EPiSODES",
+      "movieName": "Final Table (Season 1) & | PrimeVideo Series | ALL EPiSODES",
+      "year": null,
+      "qualityBadge": "FHD",
+      "link": "/final-table-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-narmada-story-2026-webrip-hindi-full-movie",
+      "slug": "the-narmada-story-2026-webrip-hindi-full-movie",
+      "title": "The Narmada Story (2026) DS & | Full Movie",
+      "movieName": "The Narmada Story (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/the-narmada-story-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/hxuDlxqCcyaB4Z3mk3TPQI1WWtm.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "dark-season-1-hindi-studio-dub-webrip-all-episodes",
       "slug": "dark-season-1-hindi-studio-dub-webrip-all-episodes",
