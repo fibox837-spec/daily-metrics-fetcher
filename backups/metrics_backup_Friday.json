@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-04T14:24:40.277Z",
-  "total_records": 533,
+  "last_updated": "2026-12-04T22:21:18.492Z",
+  "total_records": 536,
   "dataset": [
+    {
+      "id": "the-gallerist-2026-webrip-hindi-full-movie",
+      "slug": "the-gallerist-2026-webrip-hindi-full-movie",
+      "title": "The Gallerist (2026) & | Full Movie",
+      "movieName": "The Gallerist (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/the-gallerist-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "eetha-2026-hindi-line-hdtc-full-movie",
+      "slug": "eetha-2026-hindi-line-hdtc-full-movie",
+      "title": "Eetha (2026) HQ-HDTC (LiNE) & | Full Movie",
+      "movieName": "Eetha (2026) HQ-HDTC (LiNE) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/eetha-2026-hindi-line-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "operation-kabul-2025-webrip-hindi-full-movie",
+      "slug": "operation-kabul-2025-webrip-hindi-full-movie",
+      "title": "Operation Kabul (2025) & | Full Movie",
+      "movieName": "Operation Kabul (2025) & | Full Movie",
+      "year": 2025,
+      "qualityBadge": "FHD",
+      "link": "/operation-kabul-2025-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "eetha-2026-hdtc-hindi-full-movie",
       "slug": "eetha-2026-hdtc-hindi-full-movie",
