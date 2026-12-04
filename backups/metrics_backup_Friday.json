@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-04T05:45:12.753Z",
-  "total_records": 529,
+  "last_updated": "2026-12-04T14:24:40.277Z",
+  "total_records": 533,
   "dataset": [
+    {
+      "id": "eetha-2026-hdtc-hindi-full-movie",
+      "slug": "eetha-2026-hdtc-hindi-full-movie",
+      "title": "Eetha (2026) HDTC & | Full Movie",
+      "movieName": "Eetha (2026) HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/eetha-2026-hdtc-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/nqnErBgcFtQRR1YNernd52KddsL.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "jo-bachay-hain-sang-samait-lo-season-1-urdu-webrip-all-episodes",
+      "slug": "jo-bachay-hain-sang-samait-lo-season-1-urdu-webrip-all-episodes",
+      "title": "Jo Bachay Hain Sang Samait Lo (Season 1) & HD | |",
+      "movieName": "Jo Bachay Hain Sang Samait Lo (Season 1) & HD | |",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/jo-bachay-hain-sang-samait-lo-season-1-urdu-webrip-all-episodes/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "o-saathi-re-season-1-hindi-webrip-all-episodes",
+      "slug": "o-saathi-re-season-1-hindi-webrip-all-episodes",
+      "title": "O Saathi Re (Season 1) & HD | ALL Episodes",
+      "movieName": "O Saathi Re (Season 1) & HD | ALL Episodes",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/o-saathi-re-season-1-hindi-webrip-all-episodes/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "mookuthi-amman-2022-webrip-hindi-full-movie",
+      "slug": "mookuthi-amman-2022-webrip-hindi-full-movie",
+      "title": "Mookuthi Amman (2022) & | Full Movie",
+      "movieName": "Mookuthi Amman (2022) & | Full Movie",
+      "year": 2022,
+      "qualityBadge": "FHD",
+      "link": "/mookuthi-amman-2022-webrip-hindi-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/04/Mookuthi-Amman.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "scene-2026-hindi-webrip-full-movie",
       "slug": "scene-2026-hindi-webrip-full-movie",
