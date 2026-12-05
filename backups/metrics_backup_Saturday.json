@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-05T14:01:41.832Z",
-  "total_records": 541,
+  "last_updated": "2026-12-05T22:10:50.163Z",
+  "total_records": 542,
   "dataset": [
+    {
+      "id": "sacred-jewel-season-1-webrip-hindi-full-series",
+      "slug": "sacred-jewel-season-1-webrip-hindi-full-series",
+      "title": "Sacred Jewel (Season 1) & | PrimeVideo Series",
+      "movieName": "Sacred Jewel (Season 1) & | PrimeVideo Series",
+      "year": null,
+      "qualityBadge": "FHD",
+      "link": "/sacred-jewel-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "maatrubhumi-2026-hindi-hdtc-full-movie",
       "slug": "maatrubhumi-2026-hindi-hdtc-full-movie",
