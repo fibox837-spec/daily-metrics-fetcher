@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-05T04:05:52.951Z",
-  "total_records": 536,
+  "last_updated": "2026-12-05T14:01:41.832Z",
+  "total_records": 541,
   "dataset": [
+    {
+      "id": "maatrubhumi-2026-hindi-hdtc-full-movie",
+      "slug": "maatrubhumi-2026-hindi-hdtc-full-movie",
+      "title": "Maatrubhumi (2026) HQ-HDTC (CLEAN) & | Full Movie",
+      "movieName": "Maatrubhumi (2026) HQ-HDTC (CLEAN) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/maatrubhumi-2026-hindi-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/si4RdbdCGZSy39N2EzN8dabszim.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "clayface-2026-webrip-hindi-full-movie",
+      "slug": "clayface-2026-webrip-hindi-full-movie",
+      "title": "Clayface (2026) & | Full Movie",
+      "movieName": "Clayface (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/clayface-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "orijinal-2026-webrip-hindi-full-movie",
+      "slug": "orijinal-2026-webrip-hindi-full-movie",
+      "title": "Orijinal (2026) & | Full Movie",
+      "movieName": "Orijinal (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/orijinal-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/6awkjiQxV4y8R19cDuHvBg85iyK.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "ikk-tu-hoven-mutiyare-2026-webrip-punjabi-full-movie",
+      "slug": "ikk-tu-hoven-mutiyare-2026-webrip-punjabi-full-movie",
+      "title": "Ikk Tu Hoven Mutiyare (2026) & | Full Movie",
+      "movieName": "Ikk Tu Hoven Mutiyare (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/ikk-tu-hoven-mutiyare-2026-webrip-punjabi-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/05/45264eb82ddd96dd2817c50e86914ad3ca84d905011dfe151352f315cf382aab.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "before-i-go-to-sleep-2014-bluray-hindi-full-movie",
+      "slug": "before-i-go-to-sleep-2014-bluray-hindi-full-movie",
+      "title": "Before I Go to Sleep (2014) & | Full Movie",
+      "movieName": "Before I Go to Sleep (2014) & | Full Movie",
+      "year": 2014,
+      "qualityBadge": "FHD",
+      "link": "/before-i-go-to-sleep-2014-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "the-gallerist-2026-webrip-hindi-full-movie",
       "slug": "the-gallerist-2026-webrip-hindi-full-movie",
