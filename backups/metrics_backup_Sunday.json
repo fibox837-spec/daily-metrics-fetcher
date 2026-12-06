@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-06T03:42:58.255Z",
-  "total_records": 542,
+  "last_updated": "2026-12-06T12:55:43.947Z",
+  "total_records": 548,
   "dataset": [
+    {
+      "id": "the-devils-hour-season-3-hindi-webrip-all-episodes",
+      "slug": "the-devils-hour-season-3-hindi-webrip-all-episodes",
+      "title": "The Devil’s Hour (Season 3) & | | PrimeVideo Series",
+      "movieName": "The Devil’s Hour (Season 3) & | | PrimeVideo Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/the-devils-hour-season-3-hindi-webrip-all-episodes/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "black-hawk-down-2002-hindi-bluray-full-movie",
+      "slug": "black-hawk-down-2002-hindi-bluray-full-movie",
+      "title": "Black Hawk Down (2002) & | Full Movie",
+      "movieName": "Black Hawk Down (2002) & | Full Movie",
+      "year": 2002,
+      "qualityBadge": "FHD",
+      "link": "/black-hawk-down-2002-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/05/Black-Hawk-Down-2001.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "crocodile-2000-web-dl-hindi-dd2-0-480p-dual-audio-x264-esubs-full-movie",
+      "slug": "crocodile-2000-web-dl-hindi-dd2-0-480p-dual-audio-x264-esubs-full-movie",
+      "title": "Crocodile (2000) & | Full Movie",
+      "movieName": "Crocodile (2000) & | Full Movie",
+      "year": 2000,
+      "qualityBadge": "FHD",
+      "link": "/crocodile-2000-web-dl-hindi-dd2-0-480p-dual-audio-x264-esubs-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/05/Crocodile-2000.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "pretty-woman-1990-hindi-bluray-full-movie",
+      "slug": "pretty-woman-1990-hindi-bluray-full-movie",
+      "title": "Pretty Woman (1990) & | Full Movie",
+      "movieName": "Pretty Woman (1990) & | Full Movie",
+      "year": 1990,
+      "qualityBadge": "FHD",
+      "link": "/pretty-woman-1990-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/05/Pretty-Woman-1990.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "big-trip-2-special-delivery-2022-webrip-hindi-full-movie",
+      "slug": "big-trip-2-special-delivery-2022-webrip-hindi-full-movie",
+      "title": "Big Trip 2: Special Delivery (2022) & | Full Movie",
+      "movieName": "Big Trip 2: Special Delivery (2022) & | Full Movie",
+      "year": 2022,
+      "qualityBadge": "FHD",
+      "link": "/big-trip-2-special-delivery-2022-webrip-hindi-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/05/Big-Trip-2-Special-Delivery-2022.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-monkey-king-2014-hindi-bluray-full-movie",
+      "slug": "the-monkey-king-2014-hindi-bluray-full-movie",
+      "title": "The Monkey King (2014) & | Full Movie",
+      "movieName": "The Monkey King (2014) & | Full Movie",
+      "year": 2014,
+      "qualityBadge": "FHD",
+      "link": "/the-monkey-king-2014-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/05/The-Monkey-King-2014.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "sacred-jewel-season-1-webrip-hindi-full-series",
       "slug": "sacred-jewel-season-1-webrip-hindi-full-series",
