@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-07T03:01:36.897Z",
-  "total_records": 548,
+  "last_updated": "2026-12-07T14:45:03.642Z",
+  "total_records": 549,
   "dataset": [
+    {
+      "id": "googly-2013-uncut-webrip-hindi-full-movie",
+      "slug": "googly-2013-uncut-webrip-hindi-full-movie",
+      "title": "Googly (2013) UNCUT & | Full Movie",
+      "movieName": "Googly (2013) UNCUT & | Full Movie",
+      "year": 2013,
+      "qualityBadge": "FHD",
+      "link": "/googly-2013-uncut-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/8WPzo9nRSnHbLUiJVQ6qGU2YVRt.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "the-devils-hour-season-3-hindi-webrip-all-episodes",
       "slug": "the-devils-hour-season-3-hindi-webrip-all-episodes",
