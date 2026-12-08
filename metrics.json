@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-07T14:45:03.642Z",
-  "total_records": 549,
+  "last_updated": "2026-12-08T04:00:32.887Z",
+  "total_records": 550,
   "dataset": [
+    {
+      "id": "the-chosen-season-1-webrip-hindi-full-series",
+      "slug": "the-chosen-season-1-webrip-hindi-full-series",
+      "title": "The Chosen (Season 1) & | NF Series",
+      "movieName": "The Chosen (Season 1) & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/the-chosen-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/z5aVnxOQzrLhP2QXd605vVMDWlD.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "googly-2013-uncut-webrip-hindi-full-movie",
       "slug": "googly-2013-uncut-webrip-hindi-full-movie",
