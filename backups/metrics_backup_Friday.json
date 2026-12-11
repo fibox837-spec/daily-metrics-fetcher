@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-10T22:01:52.049Z",
-  "total_records": 570,
+  "last_updated": "2026-12-11T11:56:13.900Z",
+  "total_records": 574,
   "dataset": [
+    {
+      "id": "fall-2-deadpoint-2026-hindi-bluray-full-movie",
+      "slug": "fall-2-deadpoint-2026-hindi-bluray-full-movie",
+      "title": "Fall 2: Deadpoint (2026) & | Full Movie",
+      "movieName": "Fall 2: Deadpoint (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/fall-2-deadpoint-2026-hindi-bluray-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/yByMrDxtAvNcWlDsv5w2KJE5hCz.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "bhogi-2026-hindi-webrip-full-movie",
+      "slug": "bhogi-2026-hindi-webrip-full-movie",
+      "title": "Bhogi (2026) & | Full Movie",
+      "movieName": "Bhogi (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/bhogi-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "itllu-arjuna-2026-hindi-webrip-full-movie",
+      "slug": "itllu-arjuna-2026-hindi-webrip-full-movie",
+      "title": "Itllu Arjuna (2026) DS & | Full Movie",
+      "movieName": "Itllu Arjuna (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/itllu-arjuna-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/i8WRWBdLhbAI6z3aaQAKuYf5g4T.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "dnk-2026-hindi-webrip-full-movie",
+      "slug": "dnk-2026-hindi-webrip-full-movie",
+      "title": "DNK (2026) DS & | Full Movie",
+      "movieName": "DNK (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/dnk-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "aaram-2026-hindi-webrip-full-movie",
       "slug": "aaram-2026-hindi-webrip-full-movie",
