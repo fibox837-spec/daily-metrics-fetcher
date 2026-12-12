@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-11T11:56:13.900Z",
-  "total_records": 574,
+  "last_updated": "2026-12-12T05:19:29.970Z",
+  "total_records": 578,
   "dataset": [
+    {
+      "id": "o-m-operation-mole-2026-hindi-hdrip-full-movie",
+      "slug": "o-m-operation-mole-2026-hindi-hdrip-full-movie",
+      "title": "O.M: Operation Mole (2026) & Multi Audio | Full Movie",
+      "movieName": "O.M: Operation Mole (2026) & Multi Audio | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/o-m-operation-mole-2026-hindi-hdrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "bad-day-2026-webrip-hindi-full-movie",
+      "slug": "bad-day-2026-webrip-hindi-full-movie",
+      "title": "Bad Day (2026) & | Full Movie",
+      "movieName": "Bad Day (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/bad-day-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "proxies-2026-hindi-webrip-full-movie",
+      "slug": "proxies-2026-hindi-webrip-full-movie",
+      "title": "Proxies (2026) & | Full Movie",
+      "movieName": "Proxies (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/proxies-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "maxton-hall-the-world-between-us-season-2-webrip-hindi-full-series",
+      "slug": "maxton-hall-the-world-between-us-season-2-webrip-hindi-full-series",
+      "title": "Maxton Hall – The World Between Us (Season 2) & | PrimeVideo Series",
+      "movieName": "Maxton Hall – The World Between Us (Season 2) & | PrimeVideo Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/maxton-hall-the-world-between-us-season-2-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/XNuBxIFWQp9aSrVubRXKsaywkB.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "fall-2-deadpoint-2026-hindi-bluray-full-movie",
       "slug": "fall-2-deadpoint-2026-hindi-bluray-full-movie",
