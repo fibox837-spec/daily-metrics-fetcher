@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-14T01:35:27.002Z",
-  "total_records": 591,
+  "last_updated": "2026-12-14T16:56:15.797Z",
+  "total_records": 598,
   "dataset": [
+    {
+      "id": "pyaade-2026-hdtc-hindi-full-movie",
+      "slug": "pyaade-2026-hdtc-hindi-full-movie",
+      "title": "Pyaade (2026) HDTC & | Full Movie",
+      "movieName": "Pyaade (2026) HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/pyaade-2026-hdtc-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/e4p7gt2ZFMIX1wG4zheixVy2A5C.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "mr-mrs-grey-2026-hdtc-hindi-full-movie",
+      "slug": "mr-mrs-grey-2026-hdtc-hindi-full-movie",
+      "title": "Mr & Mrs Grey (2026) HDTC & | Full Movie",
+      "movieName": "Mr & Mrs Grey (2026) HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/mr-mrs-grey-2026-hdtc-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/cQH3XPV97MLdJ5oEmWFW66zCJMp.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "olympus-has-fallen-2013-hindi-bluray-full-movie",
+      "slug": "olympus-has-fallen-2013-hindi-bluray-full-movie",
+      "title": "Olympus Has Fallen (2013) & | Full Movie",
+      "movieName": "Olympus Has Fallen (2013) & | Full Movie",
+      "year": 2013,
+      "qualityBadge": "FHD",
+      "link": "/olympus-has-fallen-2013-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/14/Olympus-Has-Fallen-2013.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-devil-wears-prada-2006-hindi-bluray-full-movie",
+      "slug": "the-devil-wears-prada-2006-hindi-bluray-full-movie",
+      "title": "The Devil Wears Prada (2006) & | Full Movie",
+      "movieName": "The Devil Wears Prada (2006) & | Full Movie",
+      "year": 2006,
+      "qualityBadge": "FHD",
+      "link": "/the-devil-wears-prada-2006-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/14/The-Devil-Wears-Prada-2006.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-intouchables-2011-hindi-bluray-full-movie",
+      "slug": "the-intouchables-2011-hindi-bluray-full-movie",
+      "title": "The Intouchables (2011) & | Full Movie",
+      "movieName": "The Intouchables (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/the-intouchables-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/14/The-Intouchables-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-dukes-of-hazzard-2005-hindi-bluray-full-movie",
+      "slug": "the-dukes-of-hazzard-2005-hindi-bluray-full-movie",
+      "title": "The Dukes of Hazzard (2005) & | Full Movie",
+      "movieName": "The Dukes of Hazzard (2005) & | Full Movie",
+      "year": 2005,
+      "qualityBadge": "FHD",
+      "link": "/the-dukes-of-hazzard-2005-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/14/The-Dukes-of-Hazzard-2005.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-longest-yard-2005-hindi-bluray-full-movie",
+      "slug": "the-longest-yard-2005-hindi-bluray-full-movie",
+      "title": "The Longest Yard (2005) & | Full Movie",
+      "movieName": "The Longest Yard (2005) & | Full Movie",
+      "year": 2005,
+      "qualityBadge": "FHD",
+      "link": "/the-longest-yard-2005-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/14/The-Longest-Yard-2005.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "eddington-2025-bluray-hindi-full-movie",
       "slug": "eddington-2025-bluray-hindi-full-movie",
