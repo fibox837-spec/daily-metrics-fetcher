@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-13T09:28:03.165Z",
-  "total_records": 587,
+  "last_updated": "2026-12-14T01:35:27.002Z",
+  "total_records": 591,
   "dataset": [
+    {
+      "id": "eddington-2025-bluray-hindi-full-movie",
+      "slug": "eddington-2025-bluray-hindi-full-movie",
+      "title": "Eddington (2025) & | Full Movie",
+      "movieName": "Eddington (2025) & | Full Movie",
+      "year": 2025,
+      "qualityBadge": "4K",
+      "link": "/eddington-2025-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "paayum-oli-nee-yenakku-2023-uncut-webrip-hindi-full-movie",
+      "slug": "paayum-oli-nee-yenakku-2023-uncut-webrip-hindi-full-movie",
+      "title": "Paayum Oli Nee Yenakku (2023) UNCUT & | Full Movie",
+      "movieName": "Paayum Oli Nee Yenakku (2023) UNCUT & | Full Movie",
+      "year": 2023,
+      "qualityBadge": "FHD",
+      "link": "/paayum-oli-nee-yenakku-2023-uncut-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "klara-and-the-sun-2026-webrip-hindi-full-movie",
+      "slug": "klara-and-the-sun-2026-webrip-hindi-full-movie",
+      "title": "Klara and the Sun (2026) & | Full Movie",
+      "movieName": "Klara and the Sun (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/klara-and-the-sun-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "ram-jaane-1995-webrip-hindi-full-movie",
+      "slug": "ram-jaane-1995-webrip-hindi-full-movie",
+      "title": "Ram Jaane (1995) & | Full Movie",
+      "movieName": "Ram Jaane (1995) & | Full Movie",
+      "year": 1995,
+      "qualityBadge": "FHD",
+      "link": "/ram-jaane-1995-webrip-hindi-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/12/Ram-Jaane-1995.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "wwe-wrestlepalooza-2026-webrip-hindi-full-event",
       "slug": "wwe-wrestlepalooza-2026-webrip-hindi-full-event",
