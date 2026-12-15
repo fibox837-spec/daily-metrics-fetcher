@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-14T16:56:15.797Z",
-  "total_records": 598,
+  "last_updated": "2026-12-15T13:11:40.047Z",
+  "total_records": 604,
   "dataset": [
+    {
+      "id": "the-good-doctor-season-5-webrip-hindi-full-series",
+      "slug": "the-good-doctor-season-5-webrip-hindi-full-series",
+      "title": "The Good Doctor (Season 5) & | NF Series",
+      "movieName": "The Good Doctor (Season 5) & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/the-good-doctor-season-5-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/7im5GxnGbjLhSNoWrwmajDu4UmU.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "colombiana-2011-hindi-bluray-full-movie",
+      "slug": "colombiana-2011-hindi-bluray-full-movie",
+      "title": "Colombiana (2011) & | Full Movie",
+      "movieName": "Colombiana (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/colombiana-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/15/Colombiana-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "devil-in-a-blue-dress-1995-hindi-bluray-full-movie",
+      "slug": "devil-in-a-blue-dress-1995-hindi-bluray-full-movie",
+      "title": "Devil in a Blue Dress (1995) & | Full Movie",
+      "movieName": "Devil in a Blue Dress (1995) & | Full Movie",
+      "year": 1995,
+      "qualityBadge": "FHD",
+      "link": "/devil-in-a-blue-dress-1995-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/15/Devil-in-a-Blue-Dress-1995.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "short-circuit-2-1988-hindi-bluray-full-movie",
+      "slug": "short-circuit-2-1988-hindi-bluray-full-movie",
+      "title": "Short Circuit 2 (1988) & | Full Movie",
+      "movieName": "Short Circuit 2 (1988) & | Full Movie",
+      "year": 1988,
+      "qualityBadge": "FHD",
+      "link": "/short-circuit-2-1988-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/15/Short-Circuit-2-1988.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-strangers-2008-hindi-bluray-full-movie",
+      "slug": "the-strangers-2008-hindi-bluray-full-movie",
+      "title": "The Strangers (2008) & | Full Movie",
+      "movieName": "The Strangers (2008) & | Full Movie",
+      "year": 2008,
+      "qualityBadge": "FHD",
+      "link": "/the-strangers-2008-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/15/The-Strangers-2008.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "warm-bodies-2013-hindi-bluray-full-movie",
+      "slug": "warm-bodies-2013-hindi-bluray-full-movie",
+      "title": "Warm Bodies (2013) & | Full Movie",
+      "movieName": "Warm Bodies (2013) & | Full Movie",
+      "year": 2013,
+      "qualityBadge": "FHD",
+      "link": "/warm-bodies-2013-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/15/Warm-Bodies-2013.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "pyaade-2026-hdtc-hindi-full-movie",
       "slug": "pyaade-2026-hdtc-hindi-full-movie",
