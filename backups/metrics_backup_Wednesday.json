@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-15T13:11:40.047Z",
-  "total_records": 604,
+  "last_updated": "2026-12-16T06:54:46.700Z",
+  "total_records": 607,
   "dataset": [
+    {
+      "id": "bandaa-singh-chaudhary-2026-webrip-hindi-full-movie",
+      "slug": "bandaa-singh-chaudhary-2026-webrip-hindi-full-movie",
+      "title": "Bandaa Singh Chaudhary (2026) DS & | Full Movie",
+      "movieName": "Bandaa Singh Chaudhary (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/bandaa-singh-chaudhary-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/fGWhqVjB8XDVwFG5XvPVrVHgAlx.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-good-doctor-season-7-webrip-hindi-full-series",
+      "slug": "the-good-doctor-season-7-webrip-hindi-full-series",
+      "title": "The Good Doctor (Season 7) & | NF Series",
+      "movieName": "The Good Doctor (Season 7) & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/the-good-doctor-season-7-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/wB37qs3SKzH3mqmxoe0DxxYIgEF.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-good-doctor-season-6-webrip-hindi-full-series",
+      "slug": "the-good-doctor-season-6-webrip-hindi-full-series",
+      "title": "The Good Doctor (Season 6) & | NF Series",
+      "movieName": "The Good Doctor (Season 6) & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/the-good-doctor-season-6-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/d7RTAunG37ShPeBjFsaAA7lbrFw.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "the-good-doctor-season-5-webrip-hindi-full-series",
       "slug": "the-good-doctor-season-5-webrip-hindi-full-series",
