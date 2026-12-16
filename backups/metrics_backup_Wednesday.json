@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-16T06:54:46.700Z",
-  "total_records": 607,
+  "last_updated": "2026-12-16T17:48:25.375Z",
+  "total_records": 609,
   "dataset": [
+    {
+      "id": "dune-part-three-2026-hdtc-english-480p-x264-full-movie",
+      "slug": "dune-part-three-2026-hdtc-english-480p-x264-full-movie",
+      "title": "Dune: Part Three (2026) HDTC & | Full Movie",
+      "movieName": "Dune: Part Three (2026) HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/dune-part-three-2026-hdtc-english-480p-x264-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "doctor-strange-in-the-multiverse-of-madness-2022-bluray-hindi-full-movie",
+      "slug": "doctor-strange-in-the-multiverse-of-madness-2022-bluray-hindi-full-movie",
+      "title": "Doctor Strange in the Multiverse of Madness (2022) & | Full Movie",
+      "movieName": "Doctor Strange in the Multiverse of Madness (2022) & | Full Movie",
+      "year": 2022,
+      "qualityBadge": "FHD",
+      "link": "/doctor-strange-in-the-multiverse-of-madness-2022-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "bandaa-singh-chaudhary-2026-webrip-hindi-full-movie",
       "slug": "bandaa-singh-chaudhary-2026-webrip-hindi-full-movie",
