@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-16T17:48:25.375Z",
-  "total_records": 609,
+  "last_updated": "2026-12-16T23:48:15.729Z",
+  "total_records": 612,
   "dataset": [
+    {
+      "id": "ene-repeat-2026-hindi-webrip-full-movie",
+      "slug": "ene-repeat-2026-hindi-webrip-full-movie",
+      "title": "ENE Repeat (2026) & | Full Movie",
+      "movieName": "ENE Repeat (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/ene-repeat-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/lyQW4uFvoHWBOYo3WWF3Ke57PPV.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "ramayana-rise-of-a-legend-2026-hindi-webrip-full-movie",
+      "slug": "ramayana-rise-of-a-legend-2026-hindi-webrip-full-movie",
+      "title": "Ramayana: Rise of a Legend (2026) DS (DD5.1) & Multi Audio | Full Movie",
+      "movieName": "Ramayana: Rise of a Legend (2026) DS (DD5.1) & Multi Audio | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/ramayana-rise-of-a-legend-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/qPNAZE5nWKWB6UsVfps7mXyQNgS.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "beast-games-season-3-hindi-webrip-all-episodes",
+      "slug": "beast-games-season-3-hindi-webrip-all-episodes",
+      "title": "Beast Games (Season 3) & | PrimeVideo Series |",
+      "movieName": "Beast Games (Season 3) & | PrimeVideo Series |",
+      "year": null,
+      "qualityBadge": "FHD",
+      "link": "/beast-games-season-3-hindi-webrip-all-episodes/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "dune-part-three-2026-hdtc-english-480p-x264-full-movie",
       "slug": "dune-part-three-2026-hdtc-english-480p-x264-full-movie",
