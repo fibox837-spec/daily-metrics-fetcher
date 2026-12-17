@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-17T04:51:53.468Z",
-  "total_records": 613,
+  "last_updated": "2026-12-17T11:28:28.219Z",
+  "total_records": 619,
   "dataset": [
+    {
+      "id": "chor-nikal-ke-bhaga-2-2026-hindi-webrip-full-movie",
+      "slug": "chor-nikal-ke-bhaga-2-2026-hindi-webrip-full-movie",
+      "title": "Chor Nikal Ke Bhaga 2 (2026) DS & | Full Movie",
+      "movieName": "Chor Nikal Ke Bhaga 2 (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/chor-nikal-ke-bhaga-2-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "avengers-doomsday-2026-hindi-clean-hdtc-full-movie",
+      "slug": "avengers-doomsday-2026-hindi-clean-hdtc-full-movie",
+      "title": "Avengers: Doomsday (2026) HDTC & | Full Movie",
+      "movieName": "Avengers: Doomsday (2026) HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/avengers-doomsday-2026-hindi-clean-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/92W3OuevFIbIG9222uQQ3M8SgSF.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "multiplicity-1996-hindi-bluray-full-movie",
+      "slug": "multiplicity-1996-hindi-bluray-full-movie",
+      "title": "Multiplicity (1996) & | Full Movie",
+      "movieName": "Multiplicity (1996) & | Full Movie",
+      "year": 1996,
+      "qualityBadge": "FHD",
+      "link": "/multiplicity-1996-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/17/Multiplicity-1996.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "take-me-home-tonight-2011-hindi-bluray-full-movie",
+      "slug": "take-me-home-tonight-2011-hindi-bluray-full-movie",
+      "title": "Take Me Home Tonight (2011) & | Full Movie",
+      "movieName": "Take Me Home Tonight (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/take-me-home-tonight-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/17/Take-Me-Home-Tonight-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-change-up-2011-hindi-bluray-full-movie",
+      "slug": "the-change-up-2011-hindi-bluray-full-movie",
+      "title": "The Change-Up (2011) & | Full Movie",
+      "movieName": "The Change-Up (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/the-change-up-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/17/The-Change-Up-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "tower-heist-2011-hindi-bluray-full-movie",
+      "slug": "tower-heist-2011-hindi-bluray-full-movie",
+      "title": "Tower Heist (2011) & | Full Movie",
+      "movieName": "Tower Heist (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/tower-heist-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/17/Tower-Heist-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "ramayana-2026-hindi-webrip-full-movie",
       "slug": "ramayana-2026-hindi-webrip-full-movie",
