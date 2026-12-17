@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-17T17:42:49.537Z",
-  "total_records": 619,
+  "last_updated": "2026-12-17T21:50:36.080Z",
+  "total_records": 622,
   "dataset": [
+    {
+      "id": "melcow-pondicherry-2026-hindi-webrip-full-movie",
+      "slug": "melcow-pondicherry-2026-hindi-webrip-full-movie",
+      "title": "Melcow Pondicherry (2026) DS & | Full Movie",
+      "movieName": "Melcow Pondicherry (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/melcow-pondicherry-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "o-m-operation-mole-2026-hindi-webrip-full-movie",
+      "slug": "o-m-operation-mole-2026-hindi-webrip-full-movie",
+      "title": "O.M: Operation Mole (2026) & | Full Movie",
+      "movieName": "O.M: Operation Mole (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/o-m-operation-mole-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "udta-teer-2026-hindi-webrip-full-movie",
+      "slug": "udta-teer-2026-hindi-webrip-full-movie",
+      "title": "Udta Teer (2026) DS & | Full Movie",
+      "movieName": "Udta Teer (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/udta-teer-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "chor-nikal-ke-bhaga-2-2026-hindi-webrip-full-movie",
       "slug": "chor-nikal-ke-bhaga-2-2026-hindi-webrip-full-movie",
