@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-19T04:05:09.765Z",
-  "total_records": 631,
+  "last_updated": "2026-12-19T10:29:31.200Z",
+  "total_records": 635,
   "dataset": [
+    {
+      "id": "dark-season-1-hindi-dubbed-recap",
+      "slug": "dark-season-1-hindi-dubbed-recap",
+      "title": "DARK (Season 1) RECAP – Mystery/Thriller | Exclusively on HDHub4u",
+      "movieName": "DARK (Season 1) RECAP – Mystery/Thriller | Exclusively on HDHub4u",
+      "year": null,
+      "qualityBadge": "HD",
+      "link": "/dark-season-1-hindi-dubbed-recap/",
+      "posterUrl": "https://catimages.org/images/2026/12/19/DARK-S01-Hindi-Dubbed-RECAP-HDHub4u.Ag.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "your-mother-your-mother-your-mother-2026-webrip-hindi-full-movie",
+      "slug": "your-mother-your-mother-your-mother-2026-webrip-hindi-full-movie",
+      "title": "Your Mother Your Mother Your Mother (2026) & | Full Movie",
+      "movieName": "Your Mother Your Mother Your Mother (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/your-mother-your-mother-your-mother-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-12-dates-of-christmas-2026-webrip-hindi-full-movie",
+      "slug": "the-12-dates-of-christmas-2026-webrip-hindi-full-movie",
+      "title": "The 12 Dates of Christmas (2026) & | Full Movie",
+      "movieName": "The 12 Dates of Christmas (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/the-12-dates-of-christmas-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "unaccustomed-earth-season-1-webrip-hindi-full-series",
+      "slug": "unaccustomed-earth-season-1-webrip-hindi-full-series",
+      "title": "Unaccustomed Earth (Season 1) & | Full Series",
+      "movieName": "Unaccustomed Earth (Season 1) & | Full Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/unaccustomed-earth-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "call-me-bae-season-2-webrip-hindi-full-season",
       "slug": "call-me-bae-season-2-webrip-hindi-full-season",
