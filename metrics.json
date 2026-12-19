@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-19T10:29:31.200Z",
-  "total_records": 635,
+  "last_updated": "2026-12-19T15:42:17.543Z",
+  "total_records": 637,
   "dataset": [
+    {
+      "id": "frisco-king-season-1-webrip-hindi-full-series",
+      "slug": "frisco-king-season-1-webrip-hindi-full-series",
+      "title": "Frisco King (Season 1) & | Paramount+ Series |",
+      "movieName": "Frisco King (Season 1) & | Paramount+ Series |",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/frisco-king-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "mutiny-2026-bluray-hindi-full-movie",
+      "slug": "mutiny-2026-bluray-hindi-full-movie",
+      "title": "Mutiny (2026) & | Full Movie",
+      "movieName": "Mutiny (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/mutiny-2026-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "dark-season-1-hindi-dubbed-recap",
       "slug": "dark-season-1-hindi-dubbed-recap",
