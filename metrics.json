@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-20T01:42:45.370Z",
-  "total_records": 637,
+  "last_updated": "2026-12-20T07:40:07.423Z",
+  "total_records": 643,
   "dataset": [
+    {
+      "id": "dil-diya-hai-2006-hindi-webrip-full-movie",
+      "slug": "dil-diya-hai-2006-hindi-webrip-full-movie",
+      "title": "Dil Diya Hai (2006) & | Full Movie",
+      "movieName": "Dil Diya Hai (2006) & | Full Movie",
+      "year": 2006,
+      "qualityBadge": "FHD",
+      "link": "/dil-diya-hai-2006-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/20/Dil-Diya-Hai-2006.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "good-boy-bad-boy-2007-hindi-webrip-full-movie",
+      "slug": "good-boy-bad-boy-2007-hindi-webrip-full-movie",
+      "title": "Good Boy, Bad Boy (2007) & | Full Movie",
+      "movieName": "Good Boy, Bad Boy (2007) & | Full Movie",
+      "year": 2007,
+      "qualityBadge": "FHD",
+      "link": "/good-boy-bad-boy-2007-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/20/Good-Boy-Bad-Boy-2007.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "hum-tum-shabana-2011-hindi-webrip-full-movie",
+      "slug": "hum-tum-shabana-2011-hindi-webrip-full-movie",
+      "title": "Hum Tum Shabana (2011) & | Full Movie",
+      "movieName": "Hum Tum Shabana (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/hum-tum-shabana-2011-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/20/Hum-Tum-Shabana-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "jeena-sirf-merre-liye-2002-hindi-webrip-full-movie",
+      "slug": "jeena-sirf-merre-liye-2002-hindi-webrip-full-movie",
+      "title": "Jeena Sirf Merre Liye (2002) & | Full Movie",
+      "movieName": "Jeena Sirf Merre Liye (2002) & | Full Movie",
+      "year": 2002,
+      "qualityBadge": "FHD",
+      "link": "/jeena-sirf-merre-liye-2002-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/20/Jeena-Sirf-Merre-Liye-2002.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "junoon-1992-hindi-webrip-full-movie",
+      "slug": "junoon-1992-hindi-webrip-full-movie",
+      "title": "Junoon (1992) & | Full Movie",
+      "movieName": "Junoon (1992) & | Full Movie",
+      "year": 1992,
+      "qualityBadge": "FHD",
+      "link": "/junoon-1992-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/20/Junoon-1992.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "mazdoor-1983-hindi-webrip-full-movie",
+      "slug": "mazdoor-1983-hindi-webrip-full-movie",
+      "title": "Mazdoor (1983) & | Full Movie",
+      "movieName": "Mazdoor (1983) & | Full Movie",
+      "year": 1983,
+      "qualityBadge": "FHD",
+      "link": "/mazdoor-1983-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/20/Mazdoor-1983.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "frisco-king-season-1-webrip-hindi-full-series",
       "slug": "frisco-king-season-1-webrip-hindi-full-series",
