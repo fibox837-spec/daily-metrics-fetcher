@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-20T14:06:59.819Z",
-  "total_records": 644,
+  "last_updated": "2026-12-20T19:06:05.830Z",
+  "total_records": 646,
   "dataset": [
+    {
+      "id": "the-chosen-the-three-kings-2026-hindi-webrip-full-movie",
+      "slug": "the-chosen-the-three-kings-2026-hindi-webrip-full-movie",
+      "title": "The Chosen: The Three Kings (2026) & | Full Movie",
+      "movieName": "The Chosen: The Three Kings (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/the-chosen-the-three-kings-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "avengers-doomsday-2026-hindi-clean-v3-hdtc-full-movie",
+      "slug": "avengers-doomsday-2026-hindi-clean-v3-hdtc-full-movie",
+      "title": "Avengers: Doomsday (2026) V3 HQ-HDTC & | Full Movie",
+      "movieName": "Avengers: Doomsday (2026) V3 HQ-HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/avengers-doomsday-2026-hindi-clean-v3-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/92W3OuevFIbIG9222uQQ3M8SgSF.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "dark-season-2-hindi-studio-dub-webrip-all-episodes",
       "slug": "dark-season-2-hindi-studio-dub-webrip-all-episodes",
