@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-20T07:40:07.423Z",
-  "total_records": 643,
+  "last_updated": "2026-12-20T14:06:59.819Z",
+  "total_records": 644,
   "dataset": [
+    {
+      "id": "dark-season-2-hindi-studio-dub-webrip-all-episodes",
+      "slug": "dark-season-2-hindi-studio-dub-webrip-all-episodes",
+      "title": "Dark (Season 2) DS & | NF Series |",
+      "movieName": "Dark (Season 2) DS & | NF Series |",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/dark-season-2-hindi-studio-dub-webrip-all-episodes/",
+      "posterUrl": "https://catimages.org/images/2026/12/20/DARK-S02-Hindi-Dubbed-HDRip-ALL-Episodes-HDHub4u.Ag.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "dil-diya-hai-2006-hindi-webrip-full-movie",
       "slug": "dil-diya-hai-2006-hindi-webrip-full-movie",
