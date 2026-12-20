@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-20T19:06:05.830Z",
-  "total_records": 646,
+  "last_updated": "2026-12-20T23:06:47.135Z",
+  "total_records": 647,
   "dataset": [
+    {
+      "id": "love-lottery-2026-hindi-webrip-full-movie",
+      "slug": "love-lottery-2026-hindi-webrip-full-movie",
+      "title": "Love Lottery (2026) & | Full Movie",
+      "movieName": "Love Lottery (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/love-lottery-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/nDyZIYsg9aguRWWOUkR5x4OQxD1.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "the-chosen-the-three-kings-2026-hindi-webrip-full-movie",
       "slug": "the-chosen-the-three-kings-2026-hindi-webrip-full-movie",
