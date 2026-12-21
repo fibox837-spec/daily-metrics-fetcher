@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-21T04:15:58.528Z",
-  "total_records": 647,
+  "last_updated": "2026-12-21T12:39:14.045Z",
+  "total_records": 654,
   "dataset": [
+    {
+      "id": "the-cat-in-the-hat-2026-hindi-webrip-full-movie",
+      "slug": "the-cat-in-the-hat-2026-hindi-webrip-full-movie",
+      "title": "The Cat in the Hat (2026) & | Full Movie",
+      "movieName": "The Cat in the Hat (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/the-cat-in-the-hat-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "diljale-1996-hindi-webrip-full-movie",
+      "slug": "diljale-1996-hindi-webrip-full-movie",
+      "title": "Diljale (1996) & | Full Movie",
+      "movieName": "Diljale (1996) & | Full Movie",
+      "year": 1996,
+      "qualityBadge": "FHD",
+      "link": "/diljale-1996-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/21/Diljale-1996.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "my-wifes-murder-2005-hindi-webrip-full-movie",
+      "slug": "my-wifes-murder-2005-hindi-webrip-full-movie",
+      "title": "My Wife’s Murder (2005) & | Full Movie",
+      "movieName": "My Wife’s Murder (2005) & | Full Movie",
+      "year": 2005,
+      "qualityBadge": "FHD",
+      "link": "/my-wifes-murder-2005-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/21/My-Wifes-Murder-2005a9a9ca5c545adb93.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "namastey-london-2007-hindi-webrip-full-movie",
+      "slug": "namastey-london-2007-hindi-webrip-full-movie",
+      "title": "Namastey London (2007) & | Full Movie",
+      "movieName": "Namastey London (2007) & | Full Movie",
+      "year": 2007,
+      "qualityBadge": "FHD",
+      "link": "/namastey-london-2007-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/21/Namastey-London-2007.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "footloose-2011-hindi-bluray-full-movie",
+      "slug": "footloose-2011-hindi-bluray-full-movie",
+      "title": "Footloose (2011) & | Full Movie",
+      "movieName": "Footloose (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/footloose-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/21/Footloose-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "straw-dogs-2011-hindi-bluray-full-movie",
+      "slug": "straw-dogs-2011-hindi-bluray-full-movie",
+      "title": "Straw Dogs (2011) & | Full Movie",
+      "movieName": "Straw Dogs (2011) & | Full Movie",
+      "year": 2011,
+      "qualityBadge": "FHD",
+      "link": "/straw-dogs-2011-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/21/Straw-Dogs-2011.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-boat-that-rocked-aka-pirate-radio-2009-hindi-bluray-full-movie",
+      "slug": "the-boat-that-rocked-aka-pirate-radio-2009-hindi-bluray-full-movie",
+      "title": "The Boat That Rocked AKA Pirate Radio (2009) & | Full Movie",
+      "movieName": "The Boat That Rocked AKA Pirate Radio (2009) & | Full Movie",
+      "year": 2009,
+      "qualityBadge": "FHD",
+      "link": "/the-boat-that-rocked-aka-pirate-radio-2009-hindi-bluray-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/21/The.Boat.That.Rocked.AKA.Pirate.Radio.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "love-lottery-2026-hindi-webrip-full-movie",
       "slug": "love-lottery-2026-hindi-webrip-full-movie",
