@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-22T03:03:09.432Z",
-  "total_records": 654,
+  "last_updated": "2026-12-22T11:01:46.642Z",
+  "total_records": 656,
   "dataset": [
+    {
+      "id": "killer-2026-hindi-webrip-full-movie",
+      "slug": "killer-2026-hindi-webrip-full-movie",
+      "title": "Killer (2026) & | Full Movie",
+      "movieName": "Killer (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/killer-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/8JcQh6p6m9f0HhCChPVU03I26QF.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "citizen-vigilante-2026-hindi-bluray-full-movie",
+      "slug": "citizen-vigilante-2026-hindi-bluray-full-movie",
+      "title": "Citizen Vigilante (2026) & | Full Movie",
+      "movieName": "Citizen Vigilante (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/citizen-vigilante-2026-hindi-bluray-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "the-cat-in-the-hat-2026-hindi-webrip-full-movie",
       "slug": "the-cat-in-the-hat-2026-hindi-webrip-full-movie",
