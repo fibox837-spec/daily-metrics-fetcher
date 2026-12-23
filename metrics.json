@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-23T19:28:52.983Z",
-  "total_records": 671,
+  "last_updated": "2026-12-23T23:58:23.572Z",
+  "total_records": 674,
   "dataset": [
+    {
+      "id": "tony-2026-hindi-webrip-full-movie",
+      "slug": "tony-2026-hindi-webrip-full-movie",
+      "title": "Tony (2026) & | Full Movie",
+      "movieName": "Tony (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/tony-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/cKmpjFLc6YtbBPuXdrDQ5W8wuiA.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "doosra-2026-hindi-webrip-full-movie",
+      "slug": "doosra-2026-hindi-webrip-full-movie",
+      "title": "Doosra (2026) & | Full Movie",
+      "movieName": "Doosra (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/doosra-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/aKPfPohFekQdwBkmW5dXTtkKMDb.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "goat-2026-hindi-webrip-full-movie",
+      "slug": "goat-2026-hindi-webrip-full-movie",
+      "title": "G.O.A.T (2026) & | Full Movie",
+      "movieName": "G.O.A.T (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/goat-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/tRJ2zpxaCYXakOo0q1Jca7usH1R.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "hail-mary-2026-hindi-webrip-full-movie",
       "slug": "hail-mary-2026-hindi-webrip-full-movie",
