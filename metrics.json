@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-23T12:08:02.805Z",
-  "total_records": 668,
+  "last_updated": "2026-12-23T19:28:52.983Z",
+  "total_records": 671,
   "dataset": [
+    {
+      "id": "hail-mary-2026-hindi-webrip-full-movie",
+      "slug": "hail-mary-2026-hindi-webrip-full-movie",
+      "title": "Hail Mary (2026) DS & | Full Movie",
+      "movieName": "Hail Mary (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/hail-mary-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "pehla-pyaar-doosri-baar-2026-hindi-webrip-full-movie",
+      "slug": "pehla-pyaar-doosri-baar-2026-hindi-webrip-full-movie",
+      "title": "Pehla Pyaar Doosri Baar (2026) DS & | Full Movie",
+      "movieName": "Pehla Pyaar Doosri Baar (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/pehla-pyaar-doosri-baar-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "pluto-2026-webrip-hindi-full-movie",
+      "slug": "pluto-2026-webrip-hindi-full-movie",
+      "title": "Pluto (2026) & | Full Movie",
+      "movieName": "Pluto (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/pluto-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "the-substitute-season-1-webrip-hindi-full-series",
       "slug": "the-substitute-season-1-webrip-hindi-full-series",
