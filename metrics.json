@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-24T13:21:34.629Z",
-  "total_records": 679,
+  "last_updated": "2026-12-24T19:48:07.064Z",
+  "total_records": 684,
   "dataset": [
+    {
+      "id": "aakasamlo-oka-tara-2026-webrip-hindi-full-movie",
+      "slug": "aakasamlo-oka-tara-2026-webrip-hindi-full-movie",
+      "title": "Aakasamlo Oka Tara (2026) & | Full Movie",
+      "movieName": "Aakasamlo Oka Tara (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/aakasamlo-oka-tara-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "cosmic-samson-2026-webrip-hindi-full-movie",
+      "slug": "cosmic-samson-2026-webrip-hindi-full-movie",
+      "title": "Cosmic Samson (2026) & | Full Movie",
+      "movieName": "Cosmic Samson (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/cosmic-samson-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "lambodhara-2-0-2026-webrip-hindi-full-movie",
+      "slug": "lambodhara-2-0-2026-webrip-hindi-full-movie",
+      "title": "Lambodhara 2.0 (2026) & | Full Movie",
+      "movieName": "Lambodhara 2.0 (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/lambodhara-2-0-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/9I5nQegMmMxWeY4agDXe1aa0B9v.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "king-2026-hindi-clean-hdtc-full-movie",
+      "slug": "king-2026-hindi-clean-hdtc-full-movie",
+      "title": "King (2026) HDTC (CLEAN) & | Full Movie",
+      "movieName": "King (2026) HDTC (CLEAN) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/king-2026-hindi-clean-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "haiwaan-2026-webrip-hindi-full-movie",
+      "slug": "haiwaan-2026-webrip-hindi-full-movie",
+      "title": "Haiwaan : The Exclusive Cut (2026) & | Full Movie",
+      "movieName": "Haiwaan : The Exclusive Cut (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/haiwaan-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/3hvuuvYcvlhOuq6Gax2siAxoiJ5.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "man-finds-tape-2025-webrip-hindi-full-movie",
       "slug": "man-finds-tape-2025-webrip-hindi-full-movie",
