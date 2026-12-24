@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-24T05:45:15.990Z",
-  "total_records": 674,
+  "last_updated": "2026-12-24T13:21:34.629Z",
+  "total_records": 679,
   "dataset": [
+    {
+      "id": "man-finds-tape-2025-webrip-hindi-full-movie",
+      "slug": "man-finds-tape-2025-webrip-hindi-full-movie",
+      "title": "Man Finds Tape (2025) & | Full Movie",
+      "movieName": "Man Finds Tape (2025) & | Full Movie",
+      "year": 2025,
+      "qualityBadge": "FHD",
+      "link": "/man-finds-tape-2025-webrip-hindi-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/24/Man-Finds-Tape-2025.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "lockbox-2026-webrip-hindi-full-movie",
+      "slug": "lockbox-2026-webrip-hindi-full-movie",
+      "title": "Lockbox (2026) & | Full Movie",
+      "movieName": "Lockbox (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/lockbox-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/eRLuOfJyVJBN6htK6pGoVDUxkPa.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "adhure-hum-adhure-tum-2026-hindi-webrip-full-movie",
+      "slug": "adhure-hum-adhure-tum-2026-hindi-webrip-full-movie",
+      "title": "Adhure Hum Adhure Tum (2026) DS & | Full Movie",
+      "movieName": "Adhure Hum Adhure Tum (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/adhure-hum-adhure-tum-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "i-play-rocky-2026-webrip-english-full-movie",
+      "slug": "i-play-rocky-2026-webrip-english-full-movie",
+      "title": "I Play Rocky (2026) & | Full Movie",
+      "movieName": "I Play Rocky (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/i-play-rocky-2026-webrip-english-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "9%c2%bd-weeks-1986-hindi-bluray-full-movie",
+      "slug": "9%c2%bd-weeks-1986-hindi-bluray-full-movie",
+      "title": "9½ Weeks (1986) & | Full Movie",
+      "movieName": "9½ Weeks (1986) & | Full Movie",
+      "year": 1986,
+      "qualityBadge": "FHD",
+      "link": "/9%c2%bd-weeks-1986-hindi-bluray-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/24/Nine-12-Weeks-1986.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "tony-2026-hindi-webrip-full-movie",
       "slug": "tony-2026-hindi-webrip-full-movie",
