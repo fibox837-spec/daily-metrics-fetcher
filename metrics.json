@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-24T19:48:07.064Z",
-  "total_records": 684,
+  "last_updated": "2026-12-24T23:56:28.210Z",
+  "total_records": 685,
   "dataset": [
+    {
+      "id": "nakhrewaalii-2026-webrip-hindi-full-movie",
+      "slug": "nakhrewaalii-2026-webrip-hindi-full-movie",
+      "title": "Nakhrewaalii (2026) & | Full Movie",
+      "movieName": "Nakhrewaalii (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/nakhrewaalii-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "aakasamlo-oka-tara-2026-webrip-hindi-full-movie",
       "slug": "aakasamlo-oka-tara-2026-webrip-hindi-full-movie",
