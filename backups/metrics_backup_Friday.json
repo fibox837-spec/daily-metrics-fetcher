@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-25T04:59:02.647Z",
-  "total_records": 685,
+  "last_updated": "2026-12-25T12:01:56.451Z",
+  "total_records": 690,
   "dataset": [
+    {
+      "id": "king-2026-v2-hdtc-hindi-full-movie",
+      "slug": "king-2026-v2-hdtc-hindi-full-movie",
+      "title": "King (2026) V2-HQ HDTC & | Full Movie",
+      "movieName": "King (2026) V2-HQ HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/king-2026-v2-hdtc-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "mission-cross-2-2026-webrip-hindi-full-movie",
+      "slug": "mission-cross-2-2026-webrip-hindi-full-movie",
+      "title": "Mission: Cross 2 (2026) & | Full Movie",
+      "movieName": "Mission: Cross 2 (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/mission-cross-2-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "harry-potter-and-the-philosophers-stone-season-1-webrip-hindi-full-series",
+      "slug": "harry-potter-and-the-philosophers-stone-season-1-webrip-hindi-full-series",
+      "title": "Harry Potter and The Philosopher’s Stone (Season 1) & | JioHotstar Series",
+      "movieName": "Harry Potter and The Philosopher’s Stone (Season 1) & | JioHotstar Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/harry-potter-and-the-philosophers-stone-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/qj13A4WfQ2sHnhvxG4QgOA7EAvC.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "vishakha-season-1-webrip-hindi-full-series",
+      "slug": "vishakha-season-1-webrip-hindi-full-series",
+      "title": "Vishakha (Season 1) & | JioHotstar Series",
+      "movieName": "Vishakha (Season 1) & | JioHotstar Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/vishakha-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/2JJF63fC0HjlIoesAa4VcHO7lso.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "vrushakarma-2026-webrip-hindi-full-movie",
+      "slug": "vrushakarma-2026-webrip-hindi-full-movie",
+      "title": "Vrushakarma (2026) DS & | Full Movie",
+      "movieName": "Vrushakarma (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/vrushakarma-2026-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/7G1GaDcuznElF1VgC9GnHH9imiH.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "nakhrewaalii-2026-webrip-hindi-full-movie",
       "slug": "nakhrewaalii-2026-webrip-hindi-full-movie",
