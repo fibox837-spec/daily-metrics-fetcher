@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-25T19:13:00.410Z",
-  "total_records": 691,
+  "last_updated": "2026-12-25T23:43:21.907Z",
+  "total_records": 692,
   "dataset": [
+    {
+      "id": "ghost-soldier-2026-hindi-webrip-full-movie",
+      "slug": "ghost-soldier-2026-hindi-webrip-full-movie",
+      "title": "Ghost Soldier (2026) & | Full Movie",
+      "movieName": "Ghost Soldier (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/ghost-soldier-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "avengers-doomsday-2026-hindi-line-v4-hdtc-full-movie",
       "slug": "avengers-doomsday-2026-hindi-line-v4-hdtc-full-movie",
