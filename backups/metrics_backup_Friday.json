@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-25T12:01:56.451Z",
-  "total_records": 690,
+  "last_updated": "2026-12-25T19:13:00.410Z",
+  "total_records": 691,
   "dataset": [
+    {
+      "id": "avengers-doomsday-2026-hindi-line-v4-hdtc-full-movie",
+      "slug": "avengers-doomsday-2026-hindi-line-v4-hdtc-full-movie",
+      "title": "Avengers: Doomsday (2026) V4 HQ-HDTC (LiNE) & Multi Audio | Full Movie",
+      "movieName": "Avengers: Doomsday (2026) V4 HQ-HDTC (LiNE) & Multi Audio | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/avengers-doomsday-2026-hindi-line-v4-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/92W3OuevFIbIG9222uQQ3M8SgSF.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "king-2026-v2-hdtc-hindi-full-movie",
       "slug": "king-2026-v2-hdtc-hindi-full-movie",
