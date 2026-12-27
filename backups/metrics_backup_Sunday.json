@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-27T15:54:12.527Z",
-  "total_records": 697,
+  "last_updated": "2026-12-27T20:25:06.212Z",
+  "total_records": 700,
   "dataset": [
+    {
+      "id": "marsupilami-2026-bluray-hindi-full-movie",
+      "slug": "marsupilami-2026-bluray-hindi-full-movie",
+      "title": "Marsupilami (2026) & | Full Movie",
+      "movieName": "Marsupilami (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/marsupilami-2026-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/kMhVs1XqmzXlD0mDQ4rTJh4Kvf1.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "ramam-raghavam-2025-webrip-hindi-full-movie",
+      "slug": "ramam-raghavam-2025-webrip-hindi-full-movie",
+      "title": "Ramam Raghavam (2025) UNCUT & | Full Movie",
+      "movieName": "Ramam Raghavam (2025) UNCUT & | Full Movie",
+      "year": 2025,
+      "qualityBadge": "FHD",
+      "link": "/ramam-raghavam-2025-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/5TWYMBgqhLkUptG4ciO5e4ObJRT.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "ebenezer-2026-hindi-webrip-full-movie",
+      "slug": "ebenezer-2026-hindi-webrip-full-movie",
+      "title": "Ebenezer (2026) & | Full Movie",
+      "movieName": "Ebenezer (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/ebenezer-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "abcd-any-body-can-dance-2013-hindi-webrip-full-movie",
       "slug": "abcd-any-body-can-dance-2013-hindi-webrip-full-movie",
