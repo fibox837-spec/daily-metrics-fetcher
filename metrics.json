@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-27T01:13:27.625Z",
-  "total_records": 692,
+  "last_updated": "2026-12-27T08:18:14.164Z",
+  "total_records": 697,
   "dataset": [
+    {
+      "id": "abcd-any-body-can-dance-2013-hindi-webrip-full-movie",
+      "slug": "abcd-any-body-can-dance-2013-hindi-webrip-full-movie",
+      "title": "ABCD (Any Body Can Dance) (2013) & | Full Movie",
+      "movieName": "ABCD (Any Body Can Dance) (2013) & | Full Movie",
+      "year": 2013,
+      "qualityBadge": "FHD",
+      "link": "/abcd-any-body-can-dance-2013-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/26/ABCD-Any-Body-Can-Dance2013.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "jumbo-2008-hindi-webrip-full-movie",
+      "slug": "jumbo-2008-hindi-webrip-full-movie",
+      "title": "Jumbo (2008) & | Full Movie",
+      "movieName": "Jumbo (2008) & | Full Movie",
+      "year": 2008,
+      "qualityBadge": "FHD",
+      "link": "/jumbo-2008-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/26/Jumbo-2008.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "rakta-charitra-2010-hindi-webrip-full-movie",
+      "slug": "rakta-charitra-2010-hindi-webrip-full-movie",
+      "title": "Rakta Charitra (2010) & | Full Movie",
+      "movieName": "Rakta Charitra (2010) & | Full Movie",
+      "year": 2010,
+      "qualityBadge": "FHD",
+      "link": "/rakta-charitra-2010-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/27/Rakht-Charitra-2010.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "sunday-2008-hindi-webrip-full-movie",
+      "slug": "sunday-2008-hindi-webrip-full-movie",
+      "title": "Sunday (2008) & | Full Movie",
+      "movieName": "Sunday (2008) & | Full Movie",
+      "year": 2008,
+      "qualityBadge": "FHD",
+      "link": "/sunday-2008-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/27/Sunday-2008.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "raja-natwarlal-2014-hindi-webrip-full-movie",
+      "slug": "raja-natwarlal-2014-hindi-webrip-full-movie",
+      "title": "Raja Natwarlal (2014) & | Full Movie",
+      "movieName": "Raja Natwarlal (2014) & | Full Movie",
+      "year": 2014,
+      "qualityBadge": "FHD",
+      "link": "/raja-natwarlal-2014-hindi-webrip-full-movie/",
+      "posterUrl": "https://imgshare.info/images/2026/12/27/Raja-Natwarlal-2014.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "ghost-soldier-2026-hindi-webrip-full-movie",
       "slug": "ghost-soldier-2026-hindi-webrip-full-movie",
