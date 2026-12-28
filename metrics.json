@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-28T07:46:48.772Z",
-  "total_records": 703,
+  "last_updated": "2026-12-28T18:39:14.976Z",
+  "total_records": 707,
   "dataset": [
+    {
+      "id": "digger-2026-english-webrip-full-movie",
+      "slug": "digger-2026-english-webrip-full-movie",
+      "title": "Digger (2026) & | Full Movie",
+      "movieName": "Digger (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/digger-2026-english-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/pCiiS8cmhGPqLZc2JmBpOQg2S5A.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping-2026-english-webrip-full-movie",
+      "slug": "the-hunger-games-sunrise-on-the-reaping-2026-english-webrip-full-movie",
+      "title": "The Hunger Games: Sunrise on the Reaping (2026) & | Full Movie",
+      "movieName": "The Hunger Games: Sunrise on the Reaping (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/the-hunger-games-sunrise-on-the-reaping-2026-english-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-angry-birds-movie-2-2019-bluray-hindi-full-movie",
+      "slug": "the-angry-birds-movie-2-2019-bluray-hindi-full-movie",
+      "title": "The Angry Birds Movie 2 (2019) & | Full Movie",
+      "movieName": "The Angry Birds Movie 2 (2019) & | Full Movie",
+      "year": 2019,
+      "qualityBadge": "FHD",
+      "link": "/the-angry-birds-movie-2-2019-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "the-angry-birds-movie-2016-bluray-hindi-full-movie",
+      "slug": "the-angry-birds-movie-2016-bluray-hindi-full-movie",
+      "title": "The Angry Birds Movie (2016) & | Full Movie",
+      "movieName": "The Angry Birds Movie (2016) & | Full Movie",
+      "year": 2016,
+      "qualityBadge": "FHD",
+      "link": "/the-angry-birds-movie-2016-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "taken-3-2014-bluray-english-full-movie",
       "slug": "taken-3-2014-bluray-english-full-movie",
