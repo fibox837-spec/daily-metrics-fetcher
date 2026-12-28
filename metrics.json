@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-28T00:39:08.634Z",
-  "total_records": 700,
+  "last_updated": "2026-12-28T07:46:48.772Z",
+  "total_records": 703,
   "dataset": [
+    {
+      "id": "taken-3-2014-bluray-english-full-movie",
+      "slug": "taken-3-2014-bluray-english-full-movie",
+      "title": "Taken 3 (2014) UNRATED EXTENDED & | Full Movie",
+      "movieName": "Taken 3 (2014) UNRATED EXTENDED & | Full Movie",
+      "year": 2014,
+      "qualityBadge": "FHD",
+      "link": "/taken-3-2014-bluray-english-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/vzvMXMypMq7ieDofKThsxjHj9hn.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "taken-2-2012-bluray-english-full-movie",
+      "slug": "taken-2-2012-bluray-english-full-movie",
+      "title": "Taken 2 (2012) UNRATED EXTENDED & | Full Movie",
+      "movieName": "Taken 2 (2012) UNRATED EXTENDED & | Full Movie",
+      "year": 2012,
+      "qualityBadge": "FHD",
+      "link": "/taken-2-2012-bluray-english-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/yzAlcuJhpnxRPjaj7AHBRbNPQCJ.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "taken-2008-bluray-english-full-movie",
+      "slug": "taken-2008-bluray-english-full-movie",
+      "title": "Taken (2008) UNRATED EXTENDED & | Full Movie",
+      "movieName": "Taken (2008) UNRATED EXTENDED & | Full Movie",
+      "year": 2008,
+      "qualityBadge": "FHD",
+      "link": "/taken-2008-bluray-english-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/y5Va1WXDX6nZElVirPrGxf6w99B.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "marsupilami-2026-bluray-hindi-full-movie",
       "slug": "marsupilami-2026-bluray-hindi-full-movie",
