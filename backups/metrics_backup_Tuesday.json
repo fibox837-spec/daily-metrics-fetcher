@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-28T18:39:14.976Z",
-  "total_records": 707,
+  "last_updated": "2026-12-29T02:12:17.733Z",
+  "total_records": 708,
   "dataset": [
+    {
+      "id": "brother-2024-uncut-webrip-hindi-full-movie",
+      "slug": "brother-2024-uncut-webrip-hindi-full-movie",
+      "title": "Brother (2024) UNCUT & | Full Movie",
+      "movieName": "Brother (2024) UNCUT & | Full Movie",
+      "year": 2024,
+      "qualityBadge": "4K",
+      "link": "/brother-2024-uncut-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/6AKlT6eDfi8HjZ9POqQcLeGpof9.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "digger-2026-english-webrip-full-movie",
       "slug": "digger-2026-english-webrip-full-movie",
