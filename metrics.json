@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-29T10:29:59.299Z",
-  "total_records": 713,
+  "last_updated": "2026-12-29T18:32:56.584Z",
+  "total_records": 715,
   "dataset": [
+    {
+      "id": "king-2026-hindi-v3-hdtc-full-movie",
+      "slug": "king-2026-hindi-v3-hdtc-full-movie",
+      "title": "King (2026) V3 HQ-HDTC (ORGs) & Multi Audio | Full Movie",
+      "movieName": "King (2026) V3 HQ-HDTC (ORGs) & Multi Audio | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/king-2026-hindi-v3-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "irandu-vaanam-2026-hdtc-tamil-full-movie",
+      "slug": "irandu-vaanam-2026-hdtc-tamil-full-movie",
+      "title": "Irandu Vaanam (2026) HDTC & | Full Movie",
+      "movieName": "Irandu Vaanam (2026) HDTC & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/irandu-vaanam-2026-hdtc-tamil-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "any-body-can-dance-2-2015-hindi-webrip-full-movie",
       "slug": "any-body-can-dance-2-2015-hindi-webrip-full-movie",
