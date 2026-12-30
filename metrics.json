@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-30T15:49:11.910Z",
-  "total_records": 722,
+  "last_updated": "2026-12-30T21:50:39.609Z",
+  "total_records": 726,
   "dataset": [
+    {
+      "id": "one-last-shot-2026-hindi-webrip-full-movie",
+      "slug": "one-last-shot-2026-hindi-webrip-full-movie",
+      "title": "One Last Shot (2026) & | Full Movie",
+      "movieName": "One Last Shot (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/one-last-shot-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "hello-kadhal-2026-hindi-webrip-full-movie",
+      "slug": "hello-kadhal-2026-hindi-webrip-full-movie",
+      "title": "Hello Kadhal (2026) DS & | Full Movie",
+      "movieName": "Hello Kadhal (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/hello-kadhal-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "alias-rukmini-2026-hindi-webrip-full-movie",
+      "slug": "alias-rukmini-2026-hindi-webrip-full-movie",
+      "title": "Alias Rukmini (2026) DS & | Full Movie",
+      "movieName": "Alias Rukmini (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/alias-rukmini-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "hello-brother-1994-webrip-hindi-full-movie",
+      "slug": "hello-brother-1994-webrip-hindi-full-movie",
+      "title": "Hello Brother (1994) UNCUT & | Full Movie",
+      "movieName": "Hello Brother (1994) UNCUT & | Full Movie",
+      "year": 1994,
+      "qualityBadge": "FHD",
+      "link": "/hello-brother-1994-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/f2BLnilf2ELTA1riVFB7GCr8Qse.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "dark-season-3-hindi-dubbed-trailer",
       "slug": "dark-season-3-hindi-dubbed-trailer",
