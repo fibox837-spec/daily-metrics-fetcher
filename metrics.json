@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-30T00:09:17.019Z",
-  "total_records": 715,
+  "last_updated": "2026-12-30T07:39:40.413Z",
+  "total_records": 716,
   "dataset": [
+    {
+      "id": "balupu-2013-uncut-bluray-hindi-full-movie",
+      "slug": "balupu-2013-uncut-bluray-hindi-full-movie",
+      "title": "Balupu (2013) UNCUT & | Full Movie",
+      "movieName": "Balupu (2013) UNCUT & | Full Movie",
+      "year": 2013,
+      "qualityBadge": "FHD",
+      "link": "/balupu-2013-uncut-bluray-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/aHCFy6ldaVmVYFBhqF8dBdBDwc9.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "king-2026-hindi-v3-hdtc-full-movie",
       "slug": "king-2026-hindi-v3-hdtc-full-movie",
