@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-31T02:12:57.329Z",
-  "total_records": 726,
+  "last_updated": "2026-12-31T10:16:31.746Z",
+  "total_records": 732,
   "dataset": [
+    {
+      "id": "goreyan-naal-lagdi-zameen-jatt-di-2024-punjabi-webrip-fulll-movie",
+      "slug": "goreyan-naal-lagdi-zameen-jatt-di-2024-punjabi-webrip-fulll-movie",
+      "title": "Goreyan Naal Lagdi Zameen Jatt Di (2024) & | Full Movie",
+      "movieName": "Goreyan Naal Lagdi Zameen Jatt Di (2024) & | Full Movie",
+      "year": 2024,
+      "qualityBadge": "4K",
+      "link": "/goreyan-naal-lagdi-zameen-jatt-di-2024-punjabi-webrip-fulll-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/31/Goreyan-Naal-Lagdi-Zameen-Jatt-Di-2024.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "bhai-1997-hindi-webrip-full-movie",
+      "slug": "bhai-1997-hindi-webrip-full-movie",
+      "title": "Bhai (1997) & | Full Movie",
+      "movieName": "Bhai (1997) & | Full Movie",
+      "year": 1997,
+      "qualityBadge": "FHD",
+      "link": "/bhai-1997-hindi-webrip-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/31/Bhai-1997.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "ghanchakkar-2013-hindi-webrip-full-movie",
+      "slug": "ghanchakkar-2013-hindi-webrip-full-movie",
+      "title": "Ghanchakkar (2013) & | Full Movie",
+      "movieName": "Ghanchakkar (2013) & | Full Movie",
+      "year": 2013,
+      "qualityBadge": "FHD",
+      "link": "/ghanchakkar-2013-hindi-webrip-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/31/Ghanchakkar-2013.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "maine-pyar-kiya-1989-hindi-webrip-full-movie",
+      "slug": "maine-pyar-kiya-1989-hindi-webrip-full-movie",
+      "title": "Maine Pyar Kiya (1989) & | Full Movie",
+      "movieName": "Maine Pyar Kiya (1989) & | Full Movie",
+      "year": 1989,
+      "qualityBadge": "FHD",
+      "link": "/maine-pyar-kiya-1989-hindi-webrip-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/31/Maine-Pyar-Kiya-1989.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "sirf-tum-1999-hindi-webrip-full-movie",
+      "slug": "sirf-tum-1999-hindi-webrip-full-movie",
+      "title": "Sirf Tum (1999) & | Full Movie",
+      "movieName": "Sirf Tum (1999) & | Full Movie",
+      "year": 1999,
+      "qualityBadge": "FHD",
+      "link": "/sirf-tum-1999-hindi-webrip-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/31/Sirf-Tum-1999.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "yamraaj-1998-hindi-webrip-full-movie",
+      "slug": "yamraaj-1998-hindi-webrip-full-movie",
+      "title": "Yamraaj (1998) & | Full Movie",
+      "movieName": "Yamraaj (1998) & | Full Movie",
+      "year": 1998,
+      "qualityBadge": "FHD",
+      "link": "/yamraaj-1998-hindi-webrip-full-movie/",
+      "posterUrl": "https://catimages.org/images/2026/12/31/Yamraaj-1998.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "one-last-shot-2026-hindi-webrip-full-movie",
       "slug": "one-last-shot-2026-hindi-webrip-full-movie",
