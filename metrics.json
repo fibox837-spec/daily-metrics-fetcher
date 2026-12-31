@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-31T10:16:31.746Z",
-  "total_records": 732,
+  "last_updated": "2026-12-31T18:26:51.776Z",
+  "total_records": 733,
   "dataset": [
+    {
+      "id": "jumanji-open-world-2026-hindi-line-hdtc-full-movie",
+      "slug": "jumanji-open-world-2026-hindi-line-hdtc-full-movie",
+      "title": "Jumanji: Open World (2026) HQ-HDTC (LiNE) & Multi Audio | Full Movie",
+      "movieName": "Jumanji: Open World (2026) HQ-HDTC (LiNE) & Multi Audio | Full Movie",
+      "year": 2026,
+      "qualityBadge": "FHD",
+      "link": "/jumanji-open-world-2026-hindi-line-hdtc-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/1eDjE2lpIRwjAAUn1lZxonKFdB1.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "goreyan-naal-lagdi-zameen-jatt-di-2024-punjabi-webrip-fulll-movie",
       "slug": "goreyan-naal-lagdi-zameen-jatt-di-2024-punjabi-webrip-fulll-movie",
