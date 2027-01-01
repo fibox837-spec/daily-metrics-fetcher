@@ -1,7 +1,19 @@
 {
-  "last_updated": "2027-01-01T07:53:52.401Z",
-  "total_records": 736,
+  "last_updated": "2027-01-01T16:24:54.521Z",
+  "total_records": 737,
   "dataset": [
+    {
+      "id": "avengers-doomsday-2026-webrip-multi-audio-full-movie",
+      "slug": "avengers-doomsday-2026-webrip-multi-audio-full-movie",
+      "title": "Avengers: Doomsday (2026) & | Full Movie",
+      "movieName": "Avengers: Doomsday (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/avengers-doomsday-2026-webrip-multi-audio-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/tTMmREfhVd51CCg7GN73wL8cIoT.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "motor-city-2026-hindi-webrip-full-movie",
       "slug": "motor-city-2026-hindi-webrip-full-movie",
