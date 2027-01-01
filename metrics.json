@@ -1,7 +1,31 @@
 {
-  "last_updated": "2027-01-01T16:24:54.521Z",
-  "total_records": 737,
+  "last_updated": "2027-01-01T22:33:22.860Z",
+  "total_records": 739,
   "dataset": [
+    {
+      "id": "the-twin-season-1-webrip-hindi-full-series",
+      "slug": "the-twin-season-1-webrip-hindi-full-series",
+      "title": "The Twin (Season 1) & | NF Series",
+      "movieName": "The Twin (Season 1) & | NF Series",
+      "year": null,
+      "qualityBadge": "4K",
+      "link": "/the-twin-season-1-webrip-hindi-full-series/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "bujjigaadu-2008-webrip-hindi-full-movie",
+      "slug": "bujjigaadu-2008-webrip-hindi-full-movie",
+      "title": "Bujjigaadu (2008) UNCUT & | Full Movie",
+      "movieName": "Bujjigaadu (2008) UNCUT & | Full Movie",
+      "year": 2008,
+      "qualityBadge": "FHD",
+      "link": "/bujjigaadu-2008-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/pvMwlzQHWiUvakEXWM2ZreqO4cD.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "avengers-doomsday-2026-webrip-multi-audio-full-movie",
       "slug": "avengers-doomsday-2026-webrip-multi-audio-full-movie",
