@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-31T18:26:51.776Z",
-  "total_records": 733,
+  "last_updated": "2027-01-01T00:00:51.882Z",
+  "total_records": 736,
   "dataset": [
+    {
+      "id": "motor-city-2026-hindi-webrip-full-movie",
+      "slug": "motor-city-2026-hindi-webrip-full-movie",
+      "title": "Motor City (2026) & | Full Movie",
+      "movieName": "Motor City (2026) & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/motor-city-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/ca1kEKtTgMeCPipkcneVSPzj0NC.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "mayan-chapter-1-2026-hindi-webrip-full-movie",
+      "slug": "mayan-chapter-1-2026-hindi-webrip-full-movie",
+      "title": "Mayan: Chapter 1 (2026) DS & | Full Movie",
+      "movieName": "Mayan: Chapter 1 (2026) DS & | Full Movie",
+      "year": 2026,
+      "qualityBadge": "4K",
+      "link": "/mayan-chapter-1-2026-hindi-webrip-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/rpDMyzBdN2MjJmpFdosPCVqtxI3.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
+    {
+      "id": "janatha-garage-2016-uncut-webrip-hindi-full-movie",
+      "slug": "janatha-garage-2016-uncut-webrip-hindi-full-movie",
+      "title": "Janatha Garage (2016) UNCUT & | Full Movie",
+      "movieName": "Janatha Garage (2016) UNCUT & | Full Movie",
+      "year": 2016,
+      "qualityBadge": "FHD",
+      "link": "/janatha-garage-2016-uncut-webrip-hindi-full-movie/",
+      "posterUrl": "https://image.tmdb.org/t/p/w342/t55gljwGdc7t3JyoSfeiHmCfqYP.jpg",
+      "isHindi": true,
+      "isDualAudio": true
+    },
     {
       "id": "jumanji-open-world-2026-hindi-line-hdtc-full-movie",
       "slug": "jumanji-open-world-2026-hindi-line-hdtc-full-movie",
